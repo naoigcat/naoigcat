@@ -21,8 +21,8 @@
     <text x="30" y="42" class="title">GitHub Stats</text>
     <text x="30" y="82" class="column">Metric</text>
     <text x="300" y="82" class="column" text-anchor="end">Total</text>
-    <text x="430" y="82" class="column" text-anchor="end">2026</text>
-    <text x="550" y="82" class="column" text-anchor="end">2025</text>
+    <text x="430" y="82" class="column" text-anchor="end">2027</text>
+    <text x="550" y="82" class="column" text-anchor="end">2026</text>
     <text x="602" y="82" class="section">Top Languages</text>
     <line x1="580" y1="60" x2="580" y2="274" class="divider" />
 
@@ -30,29 +30,29 @@
         <line x1="30" y1="92" x2="560" y2="92" class="divider" />
         <text x="30" y="129" class="metric">Commits</text>
         <text x="300" y="131" class="value" text-anchor="end">1,064</text>
-        <text x="430" y="131" class="value" text-anchor="end">546</text>
-        <text x="550" y="131" class="value" text-anchor="end">39</text>
+        <text x="430" y="131" class="value" text-anchor="end">0</text>
+        <text x="550" y="131" class="value" text-anchor="end">546</text>
     </g>
     <g>
         <line x1="30" y1="138" x2="560" y2="138" class="divider" />
         <text x="30" y="175" class="metric">Pull Requests</text>
         <text x="300" y="177" class="value" text-anchor="end">10</text>
-        <text x="430" y="177" class="value" text-anchor="end">4</text>
-        <text x="550" y="177" class="value" text-anchor="end">2</text>
+        <text x="430" y="177" class="value" text-anchor="end">0</text>
+        <text x="550" y="177" class="value" text-anchor="end">4</text>
     </g>
     <g>
         <line x1="30" y1="184" x2="560" y2="184" class="divider" />
         <text x="30" y="221" class="metric">Issues</text>
         <text x="300" y="223" class="value" text-anchor="end">6</text>
-        <text x="430" y="223" class="value" text-anchor="end">1</text>
-        <text x="550" y="223" class="value" text-anchor="end">0</text>
+        <text x="430" y="223" class="value" text-anchor="end">0</text>
+        <text x="550" y="223" class="value" text-anchor="end">1</text>
     </g>
     <g>
         <line x1="30" y1="230" x2="560" y2="230" class="divider" />
         <text x="30" y="267" class="metric">Contributions</text>
         <text x="300" y="269" class="value" text-anchor="end">1,080</text>
-        <text x="430" y="269" class="value" text-anchor="end">551</text>
-        <text x="550" y="269" class="value" text-anchor="end">41</text>
+        <text x="430" y="269" class="value" text-anchor="end">0</text>
+        <text x="550" y="269" class="value" text-anchor="end">551</text>
     </g>
 
     <g>
@@ -91,5 +91,5 @@
         <rect x="602" y="257" width="29" height="6" rx="3" fill="#3178c6" />
     </g>
     <line x1="30" y1="278" x2="982" y2="278" class="divider" />
-    <text x="30" y="302" class="footnote">Updated Dec 31, 2026 (Asia/Tokyo) · Public activity and owned repository languages.</text>
+    <text x="30" y="302" class="footnote">Updated Jan 1, 2027 (Asia/Tokyo) · Public activity and owned repository languages.</text>
 </svg>
